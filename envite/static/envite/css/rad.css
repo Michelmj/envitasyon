@@ -1,4 +1,4 @@
-/*
+
 :root {
     --cream: #f9f5ef;
     --dark: #1c1a17;
@@ -20,7 +20,7 @@ body {
     overflow-x: hidden;
 }
 
-/* ── HERO ── *
+/* ── HERO ── */
 .hero {
     min-height: 100vh;
     display: flex;

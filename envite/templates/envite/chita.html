@@ -1,5 +1,5 @@
 
-{% comment %} {% load static %}
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -49,16 +49,16 @@
         </div>
       {% endif %}
     {% endif %}
-  </div> {% endcomment %}
+  </div>
 
-  {% comment %} <!-- FLOOR PLAN -->
+  <!-- FLOOR PLAN -->
   <div class="floorplan" id="floorplan">
     <img src="{% static 'envite/images/floorplan.jpeg' %}" alt="Seating floor plan">
     {% if spot %}
       <span class="pin" style="left: {{ spot.0 }}%; top: {{ spot.1 }}%;"></span>
     {% endif %}
-  </div> {% endcomment %}
-{% comment %} 
+  </div> 
+
   <!-- SEATING CHART -->
   <div class="seating-container">
     <div class="seating-label">Seating Arrangement</div>

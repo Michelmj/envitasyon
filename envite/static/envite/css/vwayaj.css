@@ -1,11 +1,11 @@
-/*── SECTIONS WRAPPER ──
+/* ── SECTIONS WRAPPER ── */
 .sections {
     max-width: 900px;
     margin: 0 auto;
     padding: 4rem 2rem 6rem;
 }
 
-/* ── SECTION ── *
+/* ── SECTION ── */
 .section {
     display: grid;
     grid-template-columns: 150px 1fr;
@@ -54,10 +54,10 @@
     padding: 0;
 }
 
-/* ── RESPONSIVE ── *
+/* ── RESPONSIVE ── */
 @media (max-width: 600px) {
     .section {
         grid-template-columns: 1fr;
         gap: 0.5rem;
     }
-}*/
+}
