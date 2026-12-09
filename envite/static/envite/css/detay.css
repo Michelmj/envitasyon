@@ -1,4 +1,4 @@
-:root {
+/*:root {
     --cream: #f9f5ef;
     --dark: #1c1a17;
     --gold: #b89a5e;
@@ -19,7 +19,7 @@ body {
     overflow-x: hidden;
 }
 
-/* ── HERO ── */
+/* ── HERO ── *
 .hero {
     min-height: auto;
     display: flex;
@@ -108,7 +108,7 @@ body {
     animation: scrollPulse 2s ease-in-out infinite;
 }
 
-/* ── SECTIONS ── */
+/* ── SECTIONS ── *
 
 iframe {
     width: 100%;
@@ -168,7 +168,7 @@ iframe {
     padding: 0;
 }
 
-/* Lightbox */
+/* Lightbox *
 .lightbox-overlay {
     display: none;
     position: fixed;
@@ -234,7 +234,7 @@ iframe {
     line-height: 1.6;
 }
 
-/* map placeholder */
+/* map placeholder 
 .map-placeholder {
     margin-top: 1.2rem;
     width: 100%;
@@ -265,7 +265,7 @@ iframe {
 
 .directions-link:hover { border-color: var(--gold); }
 
-/* contact */
+/* contact *
 .contact-item {
     display: flex;
     flex-direction: column;
@@ -285,7 +285,7 @@ iframe {
     color: var(--muted);
 }
 
-/* ── FOOTER ── */
+/* ── FOOTER ── *
 footer {
     text-align: center;
     padding: 3rem 2rem;
@@ -310,7 +310,7 @@ footer {
 
 .back-link:hover { opacity: 0.6; }
 
-/* ── ANIMATIONS ── */
+/* ── ANIMATIONS ── *
 @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -321,7 +321,7 @@ footer {
     50%       { opacity: 1; }
 }
 
-/* ── RESPONSIVE ── */
+/* ── RESPONSIVE ── *
 @media (max-width: 600px) {
     .section {
     grid-template-columns: 1fr;
@@ -329,10 +329,10 @@ footer {
     }
 }
 
-/* ── MOBILE RESPONSIVE ── */
+/* ── MOBILE RESPONSIVE ── *
 @media (max-width: 768px) {
 
-    /* Hero */
+    /* Hero *
     .front-hero {
         padding: 2rem 1rem 1.5rem;
     }
@@ -350,7 +350,7 @@ footer {
         letter-spacing: 0.15em;
     }
 
-    /* Table of contents */
+    /* Table of contents *
     .toc-container {
         margin: 2rem auto 4rem;
         padding: 0 1rem;
@@ -368,7 +368,7 @@ footer {
         font-size: 1.1rem;
     }
 
-    /* Sections */
+    /* Sections *
     .sections {
         padding: 2rem 1rem 4rem;
     }
@@ -387,7 +387,7 @@ footer {
         font-size: clamp(1.3rem, 5vw, 1.8rem);
     }
 
-    /* Images */
+    /* Images *
     .something_blue {
         width: 100% !important;
         max-width: 320px;
@@ -397,18 +397,18 @@ footer {
         width: 150px !important;
     }
 
-    /* Back link */
+    /* Back link *
     .back-link {
         margin: 1.5rem auto 3rem;
     }
 
-    /* Footer */
+    /* Footer *
     footer {
         padding: 2rem 1rem;
         font-size: 0.95rem;
     }
 
-    /* Registry */
+    /* Registry *
     .gift-row {
         grid-template-columns: 1fr !important;
     }
@@ -419,7 +419,7 @@ footer {
         height: 200px;
     }
 
-    /* Registry card */
+    /* Registry card *
     .registry-card {
         padding: 0 1rem;
     }

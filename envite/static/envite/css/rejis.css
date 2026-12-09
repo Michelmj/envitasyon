@@ -1,4 +1,4 @@
-
+/* /* 
 :root {
     --cream: #f9f5ef;
     --dark: #1c1a17;
@@ -213,7 +213,7 @@ body {
 }
 
 .copy-btn:hover { background: var(--gold-light); }
-.copy-btn.copied { background: #7a9e7e; }*/
+.copy-btn.copied { background: #7a9e7e; }*
 
 .card-note {
     font-size: 0.8rem;
@@ -224,7 +224,7 @@ body {
     text-align: center;
 }
 
-/* ── CASHAPP LINK ── */
+/* ── CASHAPP LINK ── *
 
 .cashapp-link {
     display: inline-block;
@@ -242,7 +242,7 @@ body {
 
 .cashapp-link:hover { border-color: var(--gold); }
 
-/* ── ZELLE QR CODE ── */
+/* ── ZELLE QR CODE ── *
 
 .qr-section {
     text-align: center;
@@ -266,7 +266,7 @@ body {
     margin: 0 auto;
 }
 
-/* ── GIFT LINKS ── */
+/* ── GIFT LINKS ── *
 .gift-section {
     max-width: 560px;
     margin: 3rem auto 2rem;
@@ -345,7 +345,7 @@ body {
 
 .back-link:hover { opacity: 0.6; }
 
-/* ── FOOTER ── */
+/* ── FOOTER ── *
 footer {
     text-align: center;
     padding: 3rem 2rem;
@@ -356,7 +356,7 @@ footer {
     border-top: none;
 }
 
-/* ── ANIMATIONS ── */
+/* ── ANIMATIONS ── *
 @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
     to   { opacity: 1; transform: translateY(0); }
@@ -367,10 +367,10 @@ footer {
     50%       { opacity: 1; }
 }
 
-/* ── MOBILE RESPONSIVE ── */
+/* ── MOBILE RESPONSIVE ── *
 @media (max-width: 768px) {
 
-    /* Hero */
+    /* Hero *
     .front-hero {
         padding: 2rem 1rem 1.5rem;
     }
@@ -389,18 +389,18 @@ footer {
     }
 
 
-    /* Back link */
+    /* Back link *
     .back-link {
         margin: 1.5rem auto 3rem;
     }
 
-    /* Footer */
+    /* Footer *
     footer {
         padding: 2rem 1rem;
         font-size: 0.95rem;
     }
 
-    /* Registry */
+    /* Registry *
     .gift-row {
         grid-template-columns: 1fr !important;
     }
@@ -411,7 +411,7 @@ footer {
         height: 200px;
     }
 
-    /* Registry card */
+    /* Registry card *
     .registry-card {
         padding: 0 1rem;
     }
@@ -425,4 +425,4 @@ footer {
         align-items: flex-start;
         gap: 0.8rem;
     }
-}
+} 

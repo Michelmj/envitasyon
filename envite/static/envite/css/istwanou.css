@@ -1,4 +1,4 @@
-:root {
+/*:root {
     --cream: #f9f5ef;
     --dark: #1c1a17;
     --gold: #b89a5e;
@@ -19,7 +19,7 @@ body {
     overflow-x: hidden;
 }
 
-/* ── HERO ── */
+/* ── HERO ── *
 .front-hero {
     min-height: auto;
     display: flex;
@@ -85,7 +85,7 @@ body {
     animation: fadeUp 1s ease forwards 0.9s;
 }
 
-/* ── TOC CONTAINER ── */
+/* ── TOC CONTAINER ── *
 .toc-container {
     max-width: 900px;
     margin: 4rem auto 6rem;
@@ -127,7 +127,7 @@ body {
     text-align: left;
 }
 
-/* ── STORY PARAGRAPH ── */
+/* ── STORY PARAGRAPH ── *
 .toc-card p {
     font-size: 0.9rem;
     line-height: 1.9;
@@ -137,7 +137,7 @@ body {
     max-width: 750px;
 }
 
-/* ── TOC LINKS ── */
+/* ── TOC LINKS ── *
 .toc-links {
     display: flex;
     flex-direction: column;
@@ -152,7 +152,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 1.2rem 0;
-    /*border-bottom: 1px solid var(--border);*/
+    /*border-bottom: 1px solid var(--border);*
     text-decoration: none;
 }
 
@@ -161,7 +161,7 @@ body {
     transform: translateY(0);
 }
 
-/*.toc-link:hover { opacity: 0.6; }*/
+/*.toc-link:hover { opacity: 0.6; }*
 
 .toc-link-left {
     display: flex;
@@ -197,7 +197,7 @@ body {
     color: var(--muted);
 }
 
-/* ── BACK LINK ── */
+/* ── BACK LINK ── *
 .back-link {
     display: block;
     text-align: center;
@@ -213,7 +213,7 @@ body {
 
 .back-link:hover { opacity: 0.6; }
 
-/* ── FOOTER ── */
+/* ── FOOTER ── *
 footer {
     text-align: center;
     padding: 3rem 2rem;
@@ -224,23 +224,23 @@ footer {
     border-top: 1px solid var(--border);
 }
 
-/* ── ANIMATIONS ── */
+/* ── ANIMATIONS ── *
 @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
     to   { opacity: 1; transform: translateY(0); }
 }
 
-/* ── RESPONSIVE ── */
+/* ── RESPONSIVE ── *
 @media (max-width: 600px) {
     .toc-card {
         padding: 2rem 1.5rem;
     }
 }
 
-/* ── MOBILE RESPONSIVE ── */
+/* ── MOBILE RESPONSIVE ── *
 @media (max-width: 768px) {
 
-    /* Hero */
+    /* Hero *
     .front-hero {
         padding: 2rem 1rem 1.5rem;
     }
@@ -258,7 +258,7 @@ footer {
         letter-spacing: 0.15em;
     }
 
-    /* Table of contents */
+    /* Table of contents *
     .toc-container {
         margin: 2rem auto 4rem;
         padding: 0 1rem;
@@ -276,7 +276,7 @@ footer {
         font-size: 1.1rem;
     }
 
-    /* Sections */
+    /* Sections *
     .sections {
         padding: 2rem 1rem 4rem;
     }
@@ -296,12 +296,12 @@ footer {
     }
 
 
-    /* Back link */
+    /* Back link *
     .back-link {
         margin: 1.5rem auto 3rem;
     }
 
-    /* Footer */
+    /* Footer *
     footer {
         padding: 2rem 1rem;
         font-size: 0.95rem;
