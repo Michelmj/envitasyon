@@ -13,39 +13,39 @@ TABLE_LABELS = {
     9: (485, 172), 10: (105, 152),
 }
  
-# # y of every chair along one side of the table, starting at the end nearest
-# # the head table. Seats: 1 = inside #1, 2 = outside #1, 3 = inside #2, ...
-# CHAIR_Y = {
-#     10: [107, 138, 169, 200, 231],
-#     9:  [107, 138, 169, 200, 231],
-#     8:  [268, 295, 321, 348, 382, 409, 436, 463],
-#     7:  [268, 295, 321, 348, 382, 409, 436, 463],
-#     6:  [497, 524, 551, 578, 613, 640, 667, 694],
-#     5:  [497, 524, 551, 578, 613, 640, 667, 694],
-#     4:  [728, 755, 782, 809, 844, 871, 898, 925],
-#     3:  [728, 755, 782, 809, 844, 871, 898, 925],
-#     2:  [959, 986, 1013, 1040, 1074, 1101, 1129, 1156],
-#     1:  [959, 986, 1013, 1040, 1074, 1101, 1129, 1156],
-# }
+# y of every chair along one side of the table, starting at the end nearest
+# the head table. Seats: 1 = inside #1, 2 = outside #1, 3 = inside #2, ...
+CHAIR_Y = {
+    10: [107, 138, 169, 200, 231],
+    9:  [107, 138, 169, 200, 231],
+    8:  [268, 295, 321, 348, 382, 409, 436, 463],
+    7:  [268, 295, 321, 348, 382, 409, 436, 463],
+    6:  [497, 524, 551, 578, 613, 640, 667, 694],
+    5:  [497, 524, 551, 578, 613, 640, 667, 694],
+    4:  [728, 755, 782, 809, 844, 871, 898, 925],
+    3:  [728, 755, 782, 809, 844, 871, 898, 925],
+    2:  [959, 986, 1013, 1040, 1074, 1101, 1129, 1156],
+    1:  [959, 986, 1013, 1040, 1074, 1101, 1129, 1156],
+}
  
-# LEFT_TABLES = {10, 8, 6, 4, 2}
-# INSIDE_X = {True: 177.5, False: 402.5}    # left-column tables / right-column tables
-# OUTSIDE_X = {True: 135.5, False: 444.5}
- 
- 
-# def _pct(x, y):
-#     return (round(x / IMG_W * 100, 1), round(y / IMG_H * 100, 1))
+LEFT_TABLES = {10, 8, 6, 4, 2}
+INSIDE_X = {True: 177.5, False: 402.5}    # left-column tables / right-column tables
+OUTSIDE_X = {True: 135.5, False: 444.5}
  
  
-# def seat_spot(table_num, seat):
-#     """Return (x%, y%) for a table number and seat number, or None."""
-#     ys = CHAIR_Y.get(table_num)
-#     if not ys or not seat or not 1 <= seat <= 2 * len(ys):
-#         return None
-#     left = table_num in LEFT_TABLES
-#     inside = seat % 2 == 1
-#     x = INSIDE_X[left] if inside else OUTSIDE_X[left]
-#     return _pct(x, ys[(seat - 1) // 2])
+def _pct(x, y):
+    return (round(x / IMG_W * 100, 1), round(y / IMG_H * 100, 1))
+ 
+ 
+def seat_spot(table_num, seat):
+    """Return (x%, y%) for a table number and seat number, or None."""
+    ys = CHAIR_Y.get(table_num)
+    if not ys or not seat or not 1 <= seat <= 2 * len(ys):
+        return None
+    left = table_num in LEFT_TABLES
+    inside = seat % 2 == 1
+    x = INSIDE_X[left] if inside else OUTSIDE_X[left]
+    return _pct(x, ys[(seat - 1) // 2])
  
  
 def table_spot(table_num):

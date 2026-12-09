@@ -15,8 +15,8 @@
   <section class="front-hero">
     <div class="monogram">SSC C M</div>
     <div class="divider-line"></div>
-    <div class="hero-names">Winter Wonderland Celebration</div>
-    <div class="hero-date">Thursday, 12 November 2026</div>
+    <div class="hero-names">Winter Wonderland <br> Celebration</div>
+    <div class="hero-date">Saturday, 19 December 2026</div>
   </section>
 
   <!-- SEARCH -->
@@ -51,13 +51,13 @@
     {% endif %}
   </div>
 
-  <!-- FLOOR PLAN -->
+  {% comment %} <!-- FLOOR PLAN -->
   <div class="floorplan" id="floorplan">
     <img src="{% static 'envite/images/floorplan.jpeg' %}" alt="Seating floor plan">
     {% if spot %}
       <span class="pin" style="left: {{ spot.0 }}%; top: {{ spot.1 }}%;"></span>
     {% endif %}
-  </div>
+  </div> {% endcomment %}
 
   <!-- SEATING CHART -->
   <div class="seating-container">
