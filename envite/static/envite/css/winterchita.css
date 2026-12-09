@@ -45,7 +45,7 @@ body {
 
 .monogram {
     font-family: cursive;
-    font-size: clamp(3rem, 5vw, 7rem);
+    font-size: clamp(2rem, 3vw, 4rem);
     font-weight: 100;
     color: var(--silver);
     line-height: 1.0;
